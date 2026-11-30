@@ -139,7 +139,7 @@ export default {
   he_fail: "Mesure impossible (le serveur de test 1ms.dog n’a pas répondu)",
   ep_off: "Indisponible (aucun point d’accès configuré sur ce site)",
   slow_title: "IPv6 est-il plus lent qu’IPv4 ? Pourquoi IPv6 rame, et comment y remédier · Test IPv6",
-  slow_desc: "Comparez IPv4 et IPv6 sur votre connexion : les mêmes réseaux mesurés par les deux en même temps. Voyez si IPv6 est plus lent, pourquoi (routage, MTU, tunnels, routeur) et comment corriger sans désactiver IPv6.",
+  slow_desc: "Plus lent depuis IPv6, ou un tunnel en cause ? Comparez les mêmes réseaux en IPv4 et IPv6, voyez les causes (routage, MTU, routeur) et corrigez sans désactiver IPv6.",
   slow_kw: "IPv6 lent, IPv6 plus lent qu’IPv4, vitesse IPv6 vs IPv4, latence IPv6, désactiver IPv6, préférer IPv4, IPv6 rame",
   slow_h1: "IPv6 est-il plus lent qu’IPv4 sur votre connexion ?",
   slow_og: "IPv4 et IPv6 mesurés côte à côte, et pourquoi IPv6 peut être lent",

@@ -139,7 +139,7 @@ export default {
   he_fail: "측정하지 못했어요(1ms.dog 테스트 서버가 응답하지 않아요)",
   ep_off: "사용할 수 없음(이 사이트에 엔드포인트가 설정되지 않았어요)",
   slow_title: "IPv6가 IPv4보다 느릴까? IPv6가 느리고 끊기는 원인과 해결 방법 · IPv6 테스트",
-  slow_desc: "내 인터넷에서 IPv4와 IPv6를 비교해요. 같은 네트워크를 두 방식으로 동시에 측정해서, IPv6가 더 느린지, 왜 느린지(경로, MTU, 터널, 공유기), IPv6를 끄지 않고 고치는 방법을 알려 드려요.",
+  slow_desc: "IPv6를 켠 뒤 느려졌거나 터널인지 궁금할 때: 같은 네트워크를 IPv4와 IPv6로 동시에 재서, 느린 이유(경로, MTU, 공유기)와 IPv6를 끄지 않고 고치는 법을 알려 드려요.",
   slow_kw: "IPv6 느림, IPv6 IPv4 속도 비교, IPv6 지연, IPv6 끊김, IPv6 끄기, IPv4 우선, IPv6 핑",
   slow_h1: "내 인터넷에서 IPv6가 IPv4보다 느릴까?",
   slow_og: "IPv4와 IPv6를 동시에 측정하고, IPv6가 느린 이유 알아보기",

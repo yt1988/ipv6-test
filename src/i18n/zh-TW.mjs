@@ -139,7 +139,7 @@ export default {
   he_fail: "沒測出來（連不上 1ms.dog 的測試伺服器）",
   ep_off: "不可用（本站沒有設定這個端點）",
   slow_title: "IPv6 比 IPv4 慢嗎？IPv6 很慢、卡頓的原因和解決方法 · IPv6 測試",
-  slow_desc: "線上比較你的 IPv4 和 IPv6 速度：同一批網路，兩種協定同時測。看看 IPv6 是不是比較慢、為什麼慢（線路繞路、MTU、通道、路由器），以及不必關閉 IPv6 的解決方法。",
+  slow_desc: "開了 IPv6 反而變慢，或想查有沒有走通道？同一批網路同時測 IPv4 和 IPv6，看 IPv6 是否比較慢、為何慢（繞路、MTU、路由器），不關 IPv6 也能修。",
   slow_kw: "IPv6 慢, IPv6 卡, IPv6 比 IPv4 慢, IPv4 和 IPv6 哪個快, IPv6 延遲, 關閉 IPv6, IPv4 優先",
   slow_h1: "你的 IPv6 比 IPv4 慢嗎？",
   slow_og: "IPv4 和 IPv6 同時測速，看看 IPv6 為什麼慢",
