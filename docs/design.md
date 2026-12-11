@@ -190,6 +190,30 @@ as the largest contentful paint, at p75 7,060 ms for that element against 3,364 
   by a script, not the first paint)" (#141 item 4). Keeping the two numbers apart in the report — the h1's p75
   beside the address's arrival — is a change to the report, not to the page.
 
+### The stylesheet's place in the head (2026-12-11)
+
+The audit of #177 (item 3) found the phone's first paint slow: on 26% of the tool's mobile loads the largest paint is
+the h1, at p75 4,247 ms. It is not the tests: `#probs`, the problems line a script fills, was the largest paint on
+19% of loads at p75 16,191 ms, and the hero is drawn before it.
+
+- **The first paint waits for the stylesheet, and the stylesheet was at the end of the head.** Measured on the built
+  page (375×667, Pixel profile, 400 ms RTT, 400 kbps down, 4× CPU, 3 runs), with the link after the SEO block and the
+  JSON-LD (8.0 KB into the 27.4 KB page): first paint at 1,576–1,640 ms. Moved to the first bytes of the head, after
+  the pre-paint script (1.3 KB in): 1,404–1,500 ms; at 150 ms RTT and 1.6 Mbps, 668–676 ms → 616–636 ms. The font
+  preload sits beside the link and does not hold the paint (`font-display: swap`; giving it a lower priority changed
+  nothing and was not kept).
+- **Nothing is inlined.** The styles stay in `assets/app.<hash>.css`: the shell contract forbids inlining large
+  blocks in the HTML (the shell parses every page and a free Worker request has 10 ms of CPU), and the page-size test
+  holds the HTML under 60 KB for the same reason.
+- **What remains is the network.** The built page is 27.4 KB raw (7.6 KB br); the live page is 109 KB raw because the
+  shell adds its bar and scripts to every tool page. On a 400 kbps line those bytes — not the render order — are
+  what turn into seconds, and into the field's p75.
+- **`#probs` is not the cause, and the hero already paints first.** Its `&nbsp;` is painted with the first frame, so
+  the problems text the script writes later is not a new paint (measured: filled at 1.7–5.9 s and never a
+  largest-paint candidate, though at 309×42 px it is larger than the address). It can be the largest paint only when
+  the first paint happens after the fill — a tab not shown until then, which is what 16 s p75 on 19% of loads
+  describes.
+
 ## The mainland-China view
 
 The six tests ask hosts abroad, so a network whose IPv6 works in China and nowhere else looks to them — and to the
