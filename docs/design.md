@@ -205,9 +205,9 @@ the h1, at p75 4,247 ms. It is not the tests: `#probs`, the problems line a scri
 - **Nothing is inlined.** The styles stay in `assets/app.<hash>.css`: the shell contract forbids inlining large
   blocks in the HTML (the shell parses every page and a free Worker request has 10 ms of CPU), and the page-size test
   holds the HTML under 60 KB for the same reason.
-- **What remains is the network.** The built page is 27.4 KB raw (7.6 KB br); the live page is 109 KB raw because the
-  shell adds its bar and scripts to every tool page. On a 400 kbps line those bytes — not the render order — are
-  what turn into seconds, and into the field's p75.
+- **What remains is the network.** The built page is 27.4 KB raw (7.6 KB br); the live page is about 100 KB raw
+  because the shell adds its bar and scripts to every tool page. On a 400 kbps line those bytes — not the render
+  order — are what turn into seconds, and into the field's p75.
 - **`#probs` is not the cause, and the hero already paints first.** Its `&nbsp;` is painted with the first frame, so
   the problems text the script writes later is not a new paint (measured: filled at 1.7–5.9 s and never a
   largest-paint candidate, though at 309×42 px it is larger than the address). It can be the largest paint only when
